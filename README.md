@@ -7,7 +7,7 @@
 
 ```yaml
       - name: CDK Build and Deploy
-        uses: p6m7g8-actions/cdktf-deploy@main
+        uses: p6m7g8-actions/p6-cdktf-deploy@main
         with:
           aws_region: ${{ secrets.CDK_DEPLOY_REGION }}
           aws_role: ${{ secrets.AWS_ROLE }}
