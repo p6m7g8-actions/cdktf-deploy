@@ -38,7 +38,7 @@ runs:
         role-to-assume: ${{ inputs.aws_role }}
         role-session-name: ${{ inputs.aws_session_name }}
     - name: OpenTofu
-      uses: opentofu/setup-opentofu@v1.0.8
+      uses: opentofu/setup-opentofu@v2.0.2
       with:
         tofu_version: 1.10.6
     - name: Run build
